@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Passerelles du Monde – Talents sans Frontières</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Arial, Helvetica, sans-serif; background: #f5f7fa; color: #1d2433; line-height: 1.6; }
+
+  header { background: #0b5d4b; color: #ffffff; text-align: center; padding: 40px 20px; }
+  header h1 { font-size: 1.8rem; margin-bottom: 10px; }
+  header p { font-size: 1rem; opacity: 0.95; }
+  .btn { display: inline-block; margin: 8px 4px; background: #f2a533; color: #1d2433; padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: bold; }
+  .btn-clair { background: #ffffff; color: #0b5d4b; }
+
+  section { max-width: 1100px; margin: 0 auto; padding: 36px 16px; }
+  h2 { text-align: center; margin-bottom: 24px; color: #0b5d4b; font-size: 1.5rem; }
+  .section-talents { background: #ffffff; max-width: none; }
+  .section-talents > .contenu { max-width: 1100px; margin: 0 auto; }
+  .intro-talents { text-align: center; font-size: 1.05rem; max-width: 760px; margin: 0 auto 24px; color: #4a5568; }
+  .boutons { text-align: center; }
+
+  .grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  @media (min-width: 600px) { .grid { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 900px) { .grid { grid-template-columns: 1fr 1fr 1fr; } }
+
+  .card { display: block; background: #ffffff; border-radius: 12px; padding: 22px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); border-top: 4px solid #f2a533; text-decoration: none; color: inherit; }
+  .card h3 { font-size: 1.1rem; margin-bottom: 8px; color: #0b5d4b; }
+  .card p { font-size: 0.95rem; color: #4a5568; }
+  a.card:hover { box-shadow: 0 4px 14px rgba(0,0,0,0.15); }
+
+  .semaine { background: #0b5d4b; color: #ffffff; border-radius: 16px; padding: 24px; display: grid; grid-template-columns: 1fr; gap: 20px; }
+  @media (min-width: 700px) { .semaine { grid-template-columns: 1fr 1.4fr; align-items: center; } }
+  .photo-placeholder { background: linear-gradient(135deg, #f2a533, #0b5d4b); border-radius: 12px; min-height: 240px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; font-weight: bold; color: #ffffff; }
+  .semaine h3 { font-size: 1.4rem; margin-bottom: 8px; color: #f2a533; }
+  .semaine p { margin-bottom: 8px; }
+  .semaine .label { font-weight: bold; color: #f2a533; }
+
+  .categories { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (min-width: 700px) { .categories { grid-template-columns: repeat(4, 1fr); } }
+  .categories li { background: #ffffff; border: 2px solid #0b5d4b; border-radius: 10px; padding: 14px; text-align: center; font-weight: bold; color: #0b5d4b; }
+
+  .formulaire { max-width: 640px; margin: 0 auto; background: #ffffff; border-radius: 12px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .formulaire p { margin-bottom: 12px; color: #4a5568; }
+  .formulaire ul { margin: 0 0 16px 20px; color: #4a5568; }
+
+  .partenaires { background: #f2a533; color: #1d2433; border-radius: 16px; padding: 24px; }
+  .partenaires h2 { color: #1d2433; }
+  .partenaires .grid .card { border-top: 4px solid #0b5d4b; }
+
+  .rubriques { background: #f5f7fa; }
+
+  footer { background: #1d2433; color: #cbd5e0; text-align: center; padding: 24px 16px; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Passerelles du Monde – Talents sans Frontières</h1>
+  <p>Une plateforme pour les échanges internationaux, la mobilité et la valorisation des talents africains.</p>
+  <a class="btn" href="#talents">Découvrir les rubriques</a>
+</header>
+
+<section class="section-talents" id="talents">
+  <div class="contenu">
+    <h2>Découvrir les talents africains</h2>
+    <p class="intro-talents">L'Afrique regorge de compétences, de créativité et d'innovation. Nous donnons de la visibilité aux talents africains et facilitons leur connexion avec le monde.</p>
+    <div class="boutons">
+      <a class="btn" href="#repertoire">Découvrir les talents</a>
+      <a class="btn" href="#presenter">Présenter mon talent</a>
+      <a class="btn" href="#partenaires">Devenir partenaire</a>
+    </div>
+  </div>
+</section>
+
+<section id="semaine">
+  <h2>Le talent africain de la semaine</h2>
+  <div class="semaine">
+    <div class="photo-placeholder">Photo à ajouter</div>
+    <div>
+      <h3>Nom du talent à venir</h3>
+      <p><span class="label">Pays :</span> à compléter</p>
+      <p><span class="label">Domaine d'activité :</span> à compléter</p>
+      <p><span class="label">Présentation :</span> à compléter</p>
+      <p><span class="label">Réalisations :</span> à compléter</p>
+    </div>
+  </div>
+</section>
+
+<section id="repertoire">
+  <h2>Répertoire des talents</h2>
+  <ul class="categories">
+    <li>Arts et culture</li>
+    <li>Éducation et recherche</li>
+    <li>Entrepreneuriat</li>
+    <li>Technologie et innovation</li>
+    <li>Artisanat et création</li>
+    <li>Sciences</li>
+    <li>Engagement social</li>
+  </ul>
+</section>
+
+<section id="presenter">
+  <h2>Présente ton talent</h2>
+  <div class="formulaire">
+    <p>Vous voulez faire connaître votre parcours, vos projets ou vos réalisations ? Envoyez-nous un message avec :</p>
+    <ul>
+      <li>votre nom et votre pays ;</li>
+      <li>votre domaine d'activité ;</li>
+      <li>une présentation courte ;</li>
+      <li>vos réalisations, avec un lien si possible.</li>
+    </ul>
+    <div class="boutons">
+      <a class="btn" href="mailto:arielbricemezi@gmail.com?subject=Présenter mon talent">Envoyer mon profil par e-mail</a>
+    </div>
+  </div>
+</section>
+
+<section class="rubriques" id="rubriques">
+  <h2>Nos rubriques</h2>
+  <div class="grid">
+    <a class="card" href="offres.html">
+      <h3>1. Offres d'emploi à l'international</h3>
+      <p>Trouvez des emplois proposés à l'étranger.</p>
+    </a>
+    <div class="card">
+      <h3>2. Bourses d'études et formations</h3>
+      <p>Découvrez les bourses et formations disponibles.</p>
+    </div>
+    <div class="card">
+      <h3>3. Opportunités de mobilité internationale</h3>
+      <p>Explorez les possibilités de travail, d'études et de séjour à l'étranger.</p>
+    </div>
+    <div class="card">
+      <h3>4. Programmes de volontariat et stages</h3>
+      <p>Trouvez des stages et programmes de volontariat.</p>
+    </div>
+    <div class="card">
+      <h3>5. Partenariats et échanges culturels</h3>
+      <p>Découvrez les partenariats et les échanges entre les pays.</p>
+    </div>
+    <div class="card">
+      <h3>6. Talents africains et témoignages</h3>
+      <p>Mettez en valeur les talents africains et leurs parcours.</p>
+    </div>
+    <div class="card">
+      <h3>7. Visas et procédures de candidature</h3>
+      <p>Comprenez les démarches, les visas et les étapes de candidature.</p>
+    </div>
+  </div>
+</section>
+
+<section class="partenaires" id="partenaires">
+  <h2>Nos talents à la rencontre du monde</h2>
+  <p class="intro-talents" style="color:#1d2433;">Nous mettons en relation les talents africains avec les entreprises, associations, universités et partenaires internationaux.</p>
+  <div class="grid">
+    <div class="card"><h3>Entreprises</h3><p>Recruter ou collaborer avec des talents africains.</p></div>
+    <div class="card"><h3>Associations</h3><p>Monter des projets communs et des échanges.</p></div>
+    <div class="card"><h3>Universités</h3><p>Développer des mobilités d'études et de recherche.</p></div>
+    <div class="card"><h3>Partenaires internationaux</h3><p>Soutenir la visibilité et la mobilité des talents.</p></div>
+  </div>
+  <div class="boutons" style="margin-top:20px;">
+    <a class="btn btn-clair" href="mailto:arielbricemezi@gmail.com?subject=Devenir partenaire">Devenir partenaire</a>
+  </div>
+</section>
+
+<footer>
+  <p>© Passerelles du Monde – Talents sans Frontières</p>
+</footer>
+
+</body>
+</html>
